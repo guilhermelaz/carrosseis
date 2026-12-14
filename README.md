@@ -17,6 +17,8 @@ Você conversa com o Claude e ajusta tudo num editor que abre no navegador, até
 > Se ele pedir para colar um comando no Terminal (é o Homebrew, só na primeira vez), cole, aperte Enter e digite a senha do Mac.
 > A primeira instalação demora uns minutos porque baixa o modelo que entende as falas dos vídeos (~1,6 GB).
 
+> **Para o Claude:** clone o repositório, entre na pasta e siga a seção "Instalar" do `CLAUDE.md` até o fim (rodar `./instalar.sh`, ligar o editor com `./iniciar.sh` e dar o tutorial).
+
 ## Depois de instalado, é só pedir no chat
 
 - "Abre o editor" — liga o editor e te passa o link
