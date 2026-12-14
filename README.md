@@ -9,7 +9,7 @@ Você conversa com o Claude e ajusta tudo num editor que abre no navegador, até
 2. Cole isto no chat e mande:
 
    ```
-   Instale este projeto: <COLE AQUI O LINK DESTE REPOSITÓRIO>
+   Instale este projeto: https://github.com/guilhermelaz/carrosseis
    ```
 
 3. Pronto. O Claude baixa e instala tudo e, no fim, te mostra o link do editor, a senha e como usar.
