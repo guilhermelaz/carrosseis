@@ -1,0 +1,1 @@
+Origem: github.com/bradautomates/claude-video @ 03ceb42 (v0.3.2), revisado em 2026-12-12. Só a pasta skills/watch, sem o hook de SessionStart.

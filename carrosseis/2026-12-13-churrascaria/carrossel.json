@@ -1,0 +1,345 @@
+{
+  "titulo": "Chama Gaúcha — churrascaria em Gramado",
+  "status": "aprovado",
+  "cupom": "CHAPEUDEVIAGEM",
+  "audio": false,
+  "slides": [
+    {
+      "midia": "brutos/VID_20261212_192417_839.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_192417_839.mp4",
+          "inicio": 0.3,
+          "duracao": 1.6
+        },
+        {
+          "midia": "brutos/VID_20261212_192656_843.mp4",
+          "inicio": 0,
+          "duracao": 3.2,
+          "foco": [
+            0.5,
+            0.25
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Carne com OURO?😮"
+        },
+        {
+          "texto": "Em Gramado!",
+          "y": 199
+        }
+      ],
+      "base": [
+        {
+          "texto": "E servem direto na boca!😂 Veja"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_191948_837.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_191948_837.mp4",
+          "inicio": 0,
+          "duracao": 3.8,
+          "foco": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Essa é a\nCHAMA GAÚCHA",
+          "tamanho": "g"
+        },
+        {
+          "texto": "churrascaria raiz da Serra!"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Olha essa mesa😍👉"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_191157_820.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_191157_820.mp4",
+          "inicio": 0,
+          "duracao": 1.6
+        },
+        {
+          "midia": "brutos/VID_20261212_191131_819.mp4",
+          "inicio": 0.2,
+          "duracao": 1.5
+        },
+        {
+          "midia": "brutos/VID_20261212_191355_825.mp4",
+          "inicio": 0,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_191500_828.mp4",
+          "inicio": 0.3,
+          "duracao": 1.5,
+          "foco": [
+            0.5,
+            0.3
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Muuuitos\nacompanhamentos😍",
+          "tamanho": "g"
+        },
+        {
+          "texto": "salada, molhos, arroz, maionese…",
+          "estilo": "preto"
+        }
+      ],
+      "base": [
+        {
+          "texto": "E as carnes?🤔 Veja"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_191245_823.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_191245_823.mp4",
+          "inicio": 1,
+          "duracao": 1.6
+        },
+        {
+          "midia": "brutos/VID_20261212_191857_835.mp4",
+          "inicio": 0.2,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_195000_863.mp4",
+          "inicio": 0.3,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_191533_830.mp4",
+          "inicio": 4.8,
+          "duracao": 1.5
+        },
+        {
+          "midia": "brutos/VID_20261212_194356_860.mp4",
+          "inicio": 2.4,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_191303_824.mp4",
+          "inicio": 0.2,
+          "duracao": 1.5
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Não para de\npassar carne!😂",
+          "tamanho": "g"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Mas tem uma beeem especial👉"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_192615_841.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_192615_841.mp4",
+          "inicio": 2,
+          "duracao": 1.6
+        },
+        {
+          "midia": "brutos/VID_20261212_192625_842.mp4",
+          "inicio": 0,
+          "duracao": 1.7,
+          "foco": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "midia": "brutos/VID_20261212_192625_842.mp4",
+          "inicio": 6.1,
+          "duracao": 1.8,
+          "foco": [
+            0.5,
+            0.3
+          ]
+        },
+        {
+          "midia": "brutos/VID_20261212_192625_842.mp4",
+          "inicio": 19.2,
+          "duracao": 4,
+          "foco": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Picanha com\nOURO"
+        },
+        {
+          "texto": "servida na boca de todooos!"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Até a cachaça tem ouro😮👉"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_195552_864.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_195552_864.mp4",
+          "inicio": 0.8,
+          "duracao": 1.6
+        },
+        {
+          "midia": "brutos/VID_20261212_195723_865.mp4",
+          "inicio": 15.8,
+          "duracao": 2.2
+        },
+        {
+          "midia": "brutos/VID_20261212_195723_865.mp4",
+          "inicio": 46.4,
+          "duracao": 2.1,
+          "foco": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Cachaça com\nOURO😮"
+        },
+        {
+          "texto": "pra esquentar no frio da Serra!"
+        }
+      ],
+      "base": [
+        {
+          "texto": "E a sobremesa? Com FOGO🔥👉"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_201545_870.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_201545_870.mp4",
+          "inicio": 5.2,
+          "duracao": 1.3
+        },
+        {
+          "midia": "brutos/VID_20261212_201545_870.mp4",
+          "inicio": 8.3,
+          "duracao": 1.7
+        },
+        {
+          "midia": "brutos/VID_20261212_201629_871.mp4",
+          "inicio": 0.4,
+          "duracao": 1.3
+        },
+        {
+          "midia": "brutos/VID_20261212_201706_872.mp4",
+          "inicio": 1,
+          "duracao": 2.4,
+          "foco": [
+            0.5,
+            0.35
+          ]
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Panqueca\nflambada🔥"
+        },
+        {
+          "texto": "com sorvete, na hora!"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Tem até espaço kids!🥳👉"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/VID_20261212_202754_874.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_202754_874.mp4",
+          "inicio": 0.2,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_202818_876.mp4",
+          "inicio": 0,
+          "duracao": 1.4
+        },
+        {
+          "midia": "brutos/VID_20261212_202824_877.mp4",
+          "inicio": 0.6,
+          "duracao": 1.8
+        }
+      ],
+      "topo": [
+        {
+          "texto": "Espaço kids😊"
+        },
+        {
+          "texto": "a criançada se diverte!"
+        }
+      ],
+      "base": [],
+      "seta": false
+    },
+    {
+      "tipo": "cta",
+      "midia": "brutos/VID_20261212_194843_861.mp4",
+      "trechos": [
+        {
+          "midia": "brutos/VID_20261212_194843_861.mp4",
+          "inicio": 0.5,
+          "duracao": 4.5,
+          "foco": [
+            0.5,
+            0.55
+          ]
+        }
+      ],
+      "comente": "COMENTE:",
+      "palavra": "QUERO",
+      "chamada": "E entre no grupo do whatsapp!",
+      "whatsapp": true,
+      "topoY": 98
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+app/.senha
+# mídia pesada fica fora do git (brutos, renders, proxies)
+carrosseis/*/brutos/
+carrosseis/*/saida/
+carrosseis/*/.historico/
+__pycache__/
+*.pyc
+.claude/settings.local.json

@@ -1,0 +1,117 @@
+{
+  "titulo": "Chocolate quente Lindt no centro de Gramado (exemplo, recriando a referência)",
+  "cupom": "CHAPEUDEVIAGEM",
+  "audio": false,
+  "slides": [
+    {
+      "midia": "brutos/lindt-1-capa-preco.mp4",
+      "inicio": 0,
+      "duracao": 3,
+      "topo": [
+        {
+          "texto": "CHOCOLATE QUENTE",
+          "estilo": "branco"
+        },
+        {
+          "texto": "no centro de Gramado!",
+          "estilo": "preto"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Por R$ 19,90",
+          "estilo": "verde",
+          "tamanho": 124
+        },
+        {
+          "texto": "Muito barato!!",
+          "estilo": "branco",
+          "tamanho": 64
+        }
+      ]
+    },
+    {
+      "midia": "brutos/lindt-2.mp4",
+      "duracao": 3,
+      "topo": [
+        {
+          "texto": "Essa é a loja nova da lindt em Gramado!",
+          "estilo": "branco",
+          "tamanho": "p"
+        },
+        {
+          "texto": "Tem muuuitas opções de chocolates, inclusive vários com embalagens suuper fofinhas para presentear. E claro né, época de natal tem panetone!😍",
+          "estilo": "texto",
+          "tamanho": "pp"
+        }
+      ],
+      "base": [
+        {
+          "texto": "E tem provinha😍",
+          "estilo": "preto"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/lindt-3.mp4",
+      "duracao": 3,
+      "topo": [
+        {
+          "texto": "Você ganha um chocolate pra provar!😍",
+          "estilo": "preto",
+          "tamanho": "p"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Segue essa dica!😍 —>",
+          "estilo": "branco"
+        }
+      ]
+    },
+    {
+      "midia": "brutos/lindt-4.mp4",
+      "duracao": 3,
+      "topo": [
+        {
+          "texto": "Tem vários tipos de bombons, e cada um com sabor diferente! A dica é: pega um de cada sabor para experimentar todooos!😍",
+          "estilo": "branco",
+          "tamanho": "pp"
+        }
+      ],
+      "base": [
+        {
+          "texto": "Ganha ursinho! Veja como",
+          "estilo": "preto"
+        }
+      ],
+      "seta": true
+    },
+    {
+      "midia": "brutos/lindt-5.mp4",
+      "duracao": 3,
+      "topo": [
+        {
+          "texto": "Compras a partir de R$ 499,00 você ganha um ursinho super fofinho!😍",
+          "estilo": "branco",
+          "tamanho": "p"
+        }
+      ],
+      "base": [
+        {
+          "texto": "É uma promoção limitada e enquanto durarem os estoques, verifique com o atendente antes!😊",
+          "estilo": "preto",
+          "tamanho": "pp"
+        }
+      ]
+    },
+    {
+      "tipo": "cta",
+      "midia": "brutos/lindt-6-cta-quero.mp4",
+      "duracao": 3,
+      "palavra": "QUERO",
+      "chamada": "E entre no grupo do whatsapp!"
+    }
+  ]
+}
